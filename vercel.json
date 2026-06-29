@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://cdn.discordapp.com/attachments/1519897694762565907/1520965659192983632/test.hta?ex=6a431d27&is=6a41cba7&hm=fbe29f8aa8b5008352251254521cb2ed1f0ce80a629e3cdcacd7bb6eb4e6fded&",
+      "permanent": false
+    }
+  ]
+}
